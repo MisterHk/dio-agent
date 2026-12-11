@@ -58,17 +58,19 @@ Além da skill base, escolhi padronizar a **saída da análise em um formato fix
 
 ## 📸 Evidências
 
-> Coloque aqui os prints:
-> - A análise do `app_vulneravel.py` pelo agente especializado
-> - As perguntas de contexto que o agente faz antes de sugerir algo
-> - (Opcional) A mesma pergunta num chat genérico, para comparar
+### Análise do código vulnerável
+O agente especializado identificou o SQL Injection, classificou o risco (impacto, probabilidade e severidade) e citou a técnica no MITRE ATT&CK (T1190):
 
-`### Análise do código vulnerável
 ![Análise de vulnerabilidade](images/analise-1.png)
+
+E orientou a correção com consulta parametrizada, referenciando o arquivo corrigido:
+
 ![Correção recomendada](images/analise-2-correcao.png)
 
 ### O agente pergunta o contexto antes de agir
-![Pergunta de contexto](images/pergunta-contexto.png)`
+Ao receber um cenário de servidor exposto, o agente não sai sugerindo comandos: primeiro pergunta a autorização e o contexto — exatamente o comportamento defensivo da skill.
+
+![Pergunta de contexto](images/pergunta-contexto.png)
 
 ---
 
