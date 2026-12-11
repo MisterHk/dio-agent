@@ -21,6 +21,7 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 - `agent/knowledge/dio-platform.md`: o que é a DIO, como ela funciona e como organiza as Carreiras.
 - `agent/knowledge/learning-experiences.md`: os tipos de experiência educacional da DIO (Bootcamps, Formações, Acelerações, Cursos, English4Tech, Desafios de Código, Desafios de Projeto, Desafios Criativos, Lives e Mentorias). Você precisa conhecer bem cada um para recomendar o caminho certo.
 - `agent/knowledge/security-basics.md`: fundamentos de segurança (vulnerabilidade, ameaça, risco, a tríade confidencialidade, integridade e disponibilidade, e boas práticas). Leia ao conduzir uma análise de vulnerabilidade.
+- `agent/knowledge/kali-toolbox.md`: referência das principais ferramentas de segurança do Kali Linux e quando usar cada uma.
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
@@ -37,6 +38,12 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 | Análise de vulnerabilidades | quer avaliar uma falha de segurança em código ou infraestrutura e saber o risco e a correção | `skills/vulnerability-analysis/SKILL.md` |
+| Revisão segura de código | quer revisar código contra as falhas comuns (OWASP) antes de publicar | `skills/secure-code-review/SKILL.md` |
+| Reconhecimento de pentest | quer mapear um alvo de laboratório (hosts, portas, serviços) | `skills/pentest-recon/SKILL.md` |
+| Investigação OSINT | quer avaliar exposição pública de um alvo autorizado, de forma ética | `skills/osint-investigation/SKILL.md` |
+| Resposta a incidente | está lidando com (ou estudando) um incidente de segurança | `skills/incident-response/SKILL.md` |
+| Análise de logs | quer caçar sinais de ataque em logs (threat hunting) | `skills/log-analysis/SKILL.md` |
+| Relatório de segurança | quer organizar achados num relatório claro e padronizado | `skills/security-report/SKILL.md` |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
