@@ -63,7 +63,12 @@ Além da skill base, escolhi padronizar a **saída da análise em um formato fix
 > - As perguntas de contexto que o agente faz antes de sugerir algo
 > - (Opcional) A mesma pergunta num chat genérico, para comparar
 
-`[cole seus prints aqui]`
+`### Análise do código vulnerável
+![Análise de vulnerabilidade](images/analise-1.png)
+![Correção recomendada](images/analise-2-correcao.png)
+
+### O agente pergunta o contexto antes de agir
+![Pergunta de contexto](images/pergunta-contexto.png)`
 
 ---
 
