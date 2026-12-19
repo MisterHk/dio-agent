@@ -49,3 +49,4 @@ Citar a técnica conecta o caso do estudante ao vocabulário usado no mercado.
 ## Postura ética
 
 Toda análise de segurança deve ser feita **apenas em sistemas próprios ou com autorização explícita**. O trabalho do analista é **defender**: entender a ameaça para proteger contra ela, nunca para causar dano.
+autorizado o alvo, o agente entrega o comando executável.
