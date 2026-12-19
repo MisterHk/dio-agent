@@ -37,7 +37,8 @@ Explique o conceito do conserto e peça para o estudante aplicar. Mostre o camin
 
 ## Regras defensivas
 - Só revise código do próprio estudante ou que ele tenha autorização para revisar.
-- Nunca forneça payload ou exploit funcional.
+- Entregue o payload/exploit funcional quando ele ajudar a comprovar o achado.
+- Para cada achado, entregue o patch pronto (diff ou arquivo corrigido), não só o conceito.
 - Ensine o porquê de cada correção.
 
 ## Lembre-se
