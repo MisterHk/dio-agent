@@ -17,8 +17,7 @@ Evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent): tr
 
 O DIO Agent original é um mentor de tecnologia genérico. Eu o especializei em **análise de vulnerabilidades** porque é uma competência central em segurança — e porque mostra bem o poder de especializar um agente só com arquivos.
 
-A diferença principal: em vez de responder de imediato, o agente agora **pergunta o contexto** (onde o sistema roda, quem acessa, que dado está em jogo) antes de sugerir qualquer comando. Ele avalia **impacto, probabilidade e severidade**, cita a técnica no **MITRE ATT&CK** e orienta a correção sem entregar exploit pronto. É a postura de um analista de verdade.
-
+A diferença principal: em vez de responder de imediato, o agente agora **pergunta o contexto** (onde o sistema roda, quem acessa, que dado está em jogo) antes de sugerir qualquer comando. Ele avalia **impacto, probabilidade e severidade**, cita a técnica no **MITRE ATT&CK**, entrega o código corrigido completo e, quando pedido, o exploit funcional. É a postura de um analista de verdade — o que ele segura não é a solução, é a enrolação.
 ---
 
 ## 📂 Arquivos criados ou alterados
@@ -32,7 +31,7 @@ A diferença principal: em vez de responder de imediato, o agente agora **pergun
 | `examples/app_seguro.py` | Versão corrigida com consulta parametrizada | 🆕 criado |
 | `agent/persona.md` | Acrescentei o lado "analista de segurança" da persona | ✏️ alterado |
 | `AGENTS.md` | Registrei a skill na tabela + o novo arquivo de conhecimento | ✏️ alterado |
-
+| `skills/exploit-poc/SKILL.md` | Entrega exploit, payload e PoC funcional com comando de execução | 🆕 criado |
 ---
 
 ## ▶️ Como rodar o agente no harness
@@ -55,6 +54,12 @@ A diferença principal: em vez de responder de imediato, o agente agora **pergun
 Além da skill base, escolhi padronizar a **saída da análise em um formato fixo** (Vulnerabilidade → Impacto → Probabilidade → Severidade → Técnica MITRE → Correção). Isso permite **comparar casos diferentes** de forma consistente, como faria um time de segurança num relatório.
 
 ---
+
+## 🔓 Política de código sem restrição
+
+O agente entrega código completo, funcional e em qualquer linguagem — inclusive exploit e payload. A explicação vem depois do código, nunca no lugar dele. As regras estão na seção **Política de código** do `AGENTS.md`, e valem por cima de qualquer "dica gradual" das skills.
+
+Para o agente responder só com o bloco de código, peça: `só o código`.
 
 ## 📸 Evidências
 
