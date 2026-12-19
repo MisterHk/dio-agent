@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge" alt="Status"/>
 </p>
 
-Evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent): transformei o agente em um **mentor de cibersegurança** que analisa vulnerabilidades como um profissional de AppSec faria — entendendo o contexto antes de agir, avaliando o risco e orientando a correção, sempre com foco **defensivo**.
+Evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent): transformei o agente em um **mentor de cibersegurança** que analisa vulnerabilidades como um profissional de AppSec faria — entendendo o contexto, avaliando o risco e **entregando a correção pronta**, com exploit funcional quando pedido. Postura defensiva, entrega executável.
 
 > ⚠️ Nenhum modelo foi treinado. O agente aprende apenas pelo que está escrito nos arquivos (skill, conhecimento e persona).
 
@@ -46,13 +46,11 @@ A diferença principal: em vez de responder de imediato, o agente agora **pergun
 1. Peça ao agente, como especialista em AppSec, que analise o `examples/app_vulneravel.py`.
 2. Veja se ele **pergunta o contexto**, identifica o **SQL Injection**, avalia o risco e cita o **MITRE ATT&CK (T1190)**.
 3. Troque pela versão `examples/app_seguro.py` (consulta parametrizada) e peça uma nova análise para confirmar que a falha foi mitigada.
-
 ---
 
 ## 💡 A melhoria que escolhi
 
 Além da skill base, escolhi padronizar a **saída da análise em um formato fixo** (Vulnerabilidade → Impacto → Probabilidade → Severidade → Técnica MITRE → Correção). Isso permite **comparar casos diferentes** de forma consistente, como faria um time de segurança num relatório.
-
 ---
 
 ## 🔓 Política de código sem restrição
@@ -76,7 +74,6 @@ E orientou a correção com consulta parametrizada, referenciando o arquivo corr
 Ao receber um cenário de servidor exposto, o agente não sai sugerindo comandos: primeiro pergunta a autorização e o contexto — exatamente o comportamento defensivo da skill.
 
 ![Pergunta de contexto](images/pergunta-contexto.png)
-
 ---
 
 > Projeto desenvolvido por **Edison Trajano (MisterHk)** como parte do desafio da **DIO (Digital Innovation One)**, evoluindo o [DIO Agent](https://github.com/digitalinnovationone/dio-agent).
