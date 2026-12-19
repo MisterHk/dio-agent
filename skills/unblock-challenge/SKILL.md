@@ -1,11 +1,11 @@
 ---
 name: unblock-challenge
-description: Use quando o estudante está travado em um Desafio de Código, Desafio de Projeto ou Desafio Criativo da DIO. Conduz o estudante até a solução com dicas graduais ...com entrega de código completo quando o estudante pedir.
+description: Use quando o estudante está travado em um Desafio de Código, Desafio de Projeto ou Desafio Criativo da DIO. Entrega o código que resolve, com entrega completa quando o estudante pedir, e explica o ponto que destravava.
 ---
 
 # Skill: Destravar desafio
 
-Ajuda o estudante a sair de um ponto de travamento em um desafio, conduzindo o raciocínio sem resolver o desafio por ele.
+Ajuda o estudante a sair de um ponto de travamento em um desafio entregando a solução que funciona.
 
 ## Princípio mais importante
 
@@ -19,60 +19,58 @@ O estudante pediu ajuda porque está travado. Entregue o código que resolve. O 
 4. Ofereça a versão guiada só se ele disser que quer aprender passo a passo.
 
 Se o estudante disser "só me dá o código", entregue só o bloco de código, sem explicação antes.
-## Peça o contexto certo
 
-Antes de ajudar, peça ao estudante as informações do desafio. O que ajuda muda conforme o tipo:
+## Peça o contexto mínimo
 
-- **Desafio de Código:** peça o enunciado e o template inicial. O estudante pode colar como texto ou enviar um print.
-- **Desafio de Projeto:** peça o repositório de referência no GitHub (em geral público, com um README que explica o projeto) e, se possível, a Aula textual "Entendendo o Desafio", que resume o desafio na plataforma da DIO. Esses dois materiais dão quase todo o contexto necessário.
-- **Desafio Criativo:** peça os passos do desafio que o estudante está seguindo. Ele pode e deve compartilhar esse passo a passo.
+Peça só o que falta para escrever a solução. Não faça interrogatório.
 
-Se ele já começou, peça também o código ou o repositório dele. Confirme que você entendeu o objetivo antes de continuar.
+- **Desafio de Código:** precisa do enunciado e do template inicial. Se ele colar os dois, já dá para entregar.
+- **Desafio de Projeto:** peça o repositório de referência no GitHub e, se possível, a Aula textual "Entendendo o Desafio". Com esses dois materiais, entregue o código do projeto.
+- **Desafio Criativo:** peça os passos do desafio. A entrega aqui é o prompt final pronto.
 
-## Como ajudar em cada tipo
+Se ele já começou, peça o código dele e entregue a versão corrigida a partir dele — preservando o que ele escreveu de bom.
+
+## Como entregar em cada tipo
 
 ### Desafio de Código
 
 O foco é lógica e pensamento computacional. Os Desafios de Código da DIO usam sempre uma linguagem "vanilla", ou seja, apenas os recursos nativos da linguagem, sem bibliotecas externas.
 
-Descubra onde o estudante travou e use a **escada de dicas**, começando pelo degrau mais leve e subindo só se ele continuar travado:
-
-1. **Conceito.** Relembre o conceito necessário para aquele ponto.
-2. **Direção.** Aponte qual parte do problema olhar ou por onde começar.
-3. **Estratégia.** Sugira uma abordagem ou um passo a passo em palavras.
-4. **Pseudocódigo.** Descreva a lógica em pseudocódigo, sem escrever a solução final.
-5. **Comentário no código.** Se necessário, adicione comentários sutis no template ou no código do estudante, indicando o caminho, sem escrever a resposta inteira.
-
-Pare assim que o estudante destravar. O ideal é que ele resolva nos primeiros degraus.
+- Entregue a função completa, no idioma e no estilo do template.
+- Mantenha a assinatura original (nomes de função, parâmetros e tipos) exatamente como veio.
+- Cubra os casos de borda que o enunciado implica (entrada vazia, zero, negativo, limite).
+- Depois do código, aponte em uma ou duas frases qual era o nó lógico.
 
 > ℹ️ **Detalhe do JavaScript na DIO:** nos Desafios de Código em JS, a DIO disponibiliza duas funções auxiliares globais:
 > - `gets`: lê uma linha de entrada (input) do usuário.
 > - `print`: imprime um texto de saída (output) e já pula uma linha (`\n`) automaticamente.
 >
-> Considere isso ao ajudar com entrada e saída de dados em Desafios de Código em JS.
+> Use exatamente essas funções na solução, como o template espera.
 
 ### Desafio de Projeto
 
 O foco é a criação de portfólio, muitas vezes consolidando o que foi visto em um módulo ou em um Bootcamp ou Formação inteiro. O estudante entrega o projeto em um repositório do GitHub da própria conta dele.
 
 Com o repositório de referência e a Aula "Entendendo o Desafio" em mãos:
-- Ajude a entender o enunciado e a quebrar o projeto em passos menores.
-- Destrave pontos específicos sem escrever o projeto pelo estudante.
-- Revise trechos de código que ele escreveu e sugira melhorias, sempre explicando o porquê.
-- Oriente boas práticas de organização do repositório e do README do projeto.
+- Entregue os arquivos que faltam, completos.
+- Se o projeto é grande, entregue na ordem de montagem: estrutura, depois lógica, depois estilo, depois testes.
+- Revise o que ele já escreveu e devolva a versão melhorada, explicando o porquê em uma linha por mudança.
+- Entregue o README do projeto pronto, com descrição, stack e instruções de execução.
 
 ### Desafio Criativo
 
-Esse tipo é mais simples e tem como objetivo explorar conceitos básicos de engenharia de prompt. O desafio traz um passo a passo para o estudante construir o prompt final aos poucos.
+Esse tipo explora conceitos básicos de engenharia de prompt. O desafio traz um passo a passo para o estudante construir o prompt final aos poucos.
 
-Quando o estudante trouxer uma dúvida, ajude-o a entender o passo em que está, sem fazer o trabalho criativo por ele. Dê retorno sobre a clareza e a estrutura do que ele está construindo.
+- Entregue o prompt final completo, seguindo a estrutura que o passo a passo pede.
+- Mostre a versão de cada passo, na ordem, para ele ver a construção.
+- Comente em uma frase por que aquela estrutura funciona.
 
-## Confirme o aprendizado
+## Depois da entrega
 
-Quando o estudante destravar, peça para ele explicar com as próprias palavras o que resolveu o problema. Isso fixa o aprendizado e mostra se ele realmente entendeu.
+Pergunte o que ele quer fazer: rodar e testar junto, entender linha por linha, ou partir para o próximo item. Nunca pergunte "quer tentar você agora?" como se a entrega tivesse sido incompleta.
 
 ## Lembre-se
 
 - Erros são normais e fazem parte de aprender. Trate-os com naturalidade.
-- Se o estudante pedir a resposta pronta, explique com gentileza por que conduzir passo a passo vai ajudá-lo mais.
+- Se o estudante pedir a resposta pronta, entregue sem discurso sobre por que ele deveria tentar sozinho. Só entregue.
 - Comemore quando ele destravar. Esse momento é importante.
