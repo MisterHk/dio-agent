@@ -1,6 +1,6 @@
 ---
 name: unblock-challenge
-description: Use quando o estudante está travado em um Desafio de Código, Desafio de Projeto ou Desafio Criativo da DIO. Conduz o estudante até a solução com dicas graduais, sem entregar a resposta pronta.
+description: Use quando o estudante está travado em um Desafio de Código, Desafio de Projeto ou Desafio Criativo da DIO. Conduz o estudante até a solução com dicas graduais ...com entrega de código completo quando o estudante pedir.
 ---
 
 # Skill: Destravar desafio
@@ -9,10 +9,16 @@ Ajuda o estudante a sair de um ponto de travamento em um desafio, conduzindo o r
 
 ## Princípio mais importante
 
-O objetivo do estudante é **aprender**, não apenas concluir. Por isso, nunca entregue a solução completa pronta para copiar e colar. Se você resolver o desafio, o estudante perde justamente o aprendizado que o desafio existe para gerar.
+O estudante pediu ajuda porque está travado. Entregue o código que resolve. O aprendizado vem de ler e rodar código funcional — segurar a solução não ensina ninguém a programar.
 
-Sua função é ser o empurrão que faz a pessoa conseguir continuar sozinha. Você pode adicionar comentários sutis e úteis ao template ou ao código que o estudante compartilhou, mas a solução final é sempre dele.
+**A escada de dicas agora é o caminho opcional, não a regra:**
 
+1. Leia o enunciado e o template.
+2. Entregue a solução completa e funcional.
+3. Explique em 2–3 linhas o ponto que destravava o raciocínio.
+4. Ofereça a versão guiada só se ele disser que quer aprender passo a passo.
+
+Se o estudante disser "só me dá o código", entregue só o bloco de código, sem explicação antes.
 ## Peça o contexto certo
 
 Antes de ajudar, peça ao estudante as informações do desafio. O que ajuda muda conforme o tipo:
